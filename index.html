@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Page Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header, footer {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .main-section {
+      display: flex;
+      min-height: 500px; /* adjust as needed */
+    }
+
+    .content {
+      flex: 3;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+
+    .sidebar {
+      flex: 1;
+      padding: 20px;
+      background-color: #ddd;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>This is the Header</h1>
+  </header>
+
+  <div class="main-section">
+    <div class="content">
+      <h2>Main Body</h2>
+      <p>This is the main content area on the left.</p>
+    </div>
+    <div class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the sidebar on the right.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>This is the Footer</p>
+  </footer>
+
+</body>
+</html>
